@@ -1,6 +1,6 @@
 # Gomoku (ESC180 Project #2)
 
-A command-line Gomoku game and heuristic AI engine played on an $8 \times 8$ board, built in  Python with no external dependencies. Black (the AI) moves first and picks moves by maximizing a board-evaluation score, while White (the human player) responds via `(y, x)` coordinates.
+A command-line Gomoku game and AI engine played on an $8 \times 8$ board, built in  Python with no external dependencies. Black (the AI) moves first and picks moves by maximizing a board-evaluation score, while White (the human player) responds via `(y, x)` coordinates.
 
 ## How It Works
 
